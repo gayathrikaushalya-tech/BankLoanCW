@@ -1,0 +1,474 @@
+/* ==========================================
+   BANK LOAN SYSTEM - MAIN STYLE
+   ========================================== */
+
+
+/* ==========================================
+   GENERAL
+   ========================================== */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fb;
+    color: #212529;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* ==========================================
+   NAVBAR
+   ========================================== */
+
+.navbar {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+.nav-link {
+    font-weight: 500;
+    margin: 0 4px;
+}
+
+.nav-link:hover {
+    opacity: 0.8;
+}
+
+
+/* ==========================================
+   MAIN CONTAINER
+   ========================================== */
+
+.page-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+
+/* ==========================================
+   PAGE TITLE
+   ========================================== */
+
+.page-title {
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.section-title {
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+
+/* ==========================================
+   CARDS
+   ========================================== */
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.form-card {
+    border-radius: 14px;
+}
+
+.card-header {
+    font-weight: 600;
+}
+
+
+/* ==========================================
+   DASHBOARD CARDS
+   ========================================== */
+
+.dashboard-card {
+    border-radius: 14px;
+    padding: 25px;
+    min-height: 130px;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+}
+
+.dashboard-card h2 {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.dashboard-card p {
+    margin: 0;
+    color: #6c757d;
+}
+
+
+/* ==========================================
+   FORMS
+   ========================================== */
+
+.form-control,
+.form-select {
+    min-height: 44px;
+    border-radius: 8px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+.required::after {
+    content: " *";
+    color: red;
+}
+
+
+/* ==========================================
+   BUTTONS
+   ========================================== */
+
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.btn-primary {
+    padding: 10px 20px;
+}
+
+.btn-success {
+    padding: 10px 20px;
+}
+
+.btn-danger {
+    padding: 7px 14px;
+}
+
+.btn-warning {
+    padding: 7px 14px;
+}
+
+
+/* ==========================================
+   LOGIN / REGISTER
+   ========================================== */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 15px;
+}
+
+.auth-card .card-body {
+    padding: 30px;
+}
+
+.auth-title {
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.auth-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+/* ==========================================
+   EMI BOX
+   ========================================== */
+
+.emi-box {
+    background: #f1f5ff;
+    border: 1px solid #d8e2ff;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+}
+
+.emi-value {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+
+/* ==========================================
+   TABLES
+   ========================================== */
+
+.table-container {
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+.table {
+    margin-bottom: 0;
+    vertical-align: middle;
+}
+
+.table thead th {
+    white-space: nowrap;
+}
+
+.table tbody td {
+    vertical-align: middle;
+}
+
+.table-responsive {
+    border-radius: 12px;
+}
+
+
+/* ==========================================
+   STATUS BADGES
+   ========================================== */
+
+.status-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+
+/* ==========================================
+   ADMIN PAGE
+   ========================================== */
+
+.admin-header {
+    margin-bottom: 25px;
+}
+
+.admin-section {
+    margin-bottom: 30px;
+}
+
+.admin-table-card {
+    border-radius: 14px;
+}
+
+
+/* ==========================================
+   CUSTOMER PAGE
+   ========================================== */
+
+.customer-header {
+    margin-bottom: 25px;
+}
+
+.customer-card {
+    border-radius: 14px;
+    height: 100%;
+}
+
+
+/* ==========================================
+   LOAN APPLICATION
+   ========================================== */
+
+.loan-form {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.loan-section {
+    margin-bottom: 25px;
+}
+
+.loan-submit-area {
+    text-align: center;
+    margin-top: 25px;
+}
+
+
+/* ==========================================
+   APPLICATION STATUS
+   ========================================== */
+
+.application-status-box {
+    margin-top: 20px;
+}
+
+#applicationStatusResult {
+    margin-top: 15px;
+}
+.status-approved {
+    background-color: #198754;
+    color: white;
+}
+
+.status-rejected {
+    background-color: #dc3545;
+    color: white;
+}
+
+.status-closed {
+    background-color: #212529;
+    color: white;
+}
+
+.status-new {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.status-other {
+    background-color: #6c757d;
+    color: white;
+}
+
+
+/* ==========================================
+   SEARCH AREA
+   ========================================== */
+
+.search-box {
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    max-width: 400px;
+}
+
+
+/* ==========================================
+   EMPTY TABLE MESSAGE
+   ========================================== */
+
+.empty-message {
+    text-align: center;
+    padding: 30px;
+    color: #6c757d;
+}
+
+
+/* ==========================================
+   ALERTS
+   ========================================== */
+
+.alert {
+    border-radius: 10px;
+}
+
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+
+.footer {
+    margin-top: 50px;
+    padding: 25px;
+    text-align: center;
+    background-color: #212529;
+    color: white;
+}
+
+.footer p {
+    margin: 0;
+}
+
+
+/* ==========================================
+   MOBILE NAVIGATION
+   ========================================== */
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 28px;
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .page-container {
+        padding: 20px 15px;
+    }
+
+    .page-title {
+        font-size: 1.6rem;
+    }
+
+    .dashboard-card {
+        min-height: 110px;
+        padding: 20px;
+    }
+
+    .emi-value {
+        font-size: 1.6rem;
+    }
+
+    .table {
+        font-size: 0.9rem;
+    }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE DEVICES
+   ========================================== */
+
+@media (max-width: 576px) {
+
+    .auth-card .card-body {
+        padding: 20px;
+    }
+
+    .page-container {
+        padding: 15px 10px;
+    }
+
+    .dashboard-card {
+        padding: 15px;
+    }
+
+    .btn {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    .emi-value {
+        font-size: 1.4rem;
+    }
+
+}
